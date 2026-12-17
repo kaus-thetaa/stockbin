@@ -1,8 +1,9 @@
 # StockBin — Smart Cabinet Inventory System
 
-A live-syncing inventory tracker for a physical storage cabinet, built with Google Sheets as the database, Google Apps Script as the API layer, and a static site on GitHub Pages as the frontend. No traditional backend server — the "database" is a spreadsheet, and it just works.
+StockBin maps a physical storage cabinet to a searchable grid. Google Sheets stores the inventory, Apps Script serves it as JSON, and a static frontend shows what’s in each compartment.
 
-**Live demo:** _https://kaus-thetaa.github.io/stockbin/_
+**Start here:** [StockBin case study](https://kaus-thetaa.github.io/projects/stockbin/) for screenshots and an architecture walkthrough.
+
 **Stack:** Google Sheets · Google Apps Script · vanilla JS/HTML/CSS · GitHub Pages
 
 ---
@@ -54,14 +55,7 @@ Interactive cabinet UI — compartment grid, search, live dashboard
 
 ## Setup
 
-See `SETUP.md` for full step-by-step instructions (written for someone setting this up for the first time, no prior Apps Script/GitHub experience assumed).
-
-Short version:
-1. Run `1_SheetSetup.gs` in a fresh Google Sheet's Apps Script editor to build the Inventory + Dashboard tabs.
-2. Add `2_API.gs` in the same project, deploy it as a Web App.
-3. Add `3_BulkBackfill.gs` for handling bulk CSV imports.
-4. Paste in `inventory_import_dummy.csv` for demo data.
-5. Drop your Web App URL into `index.html`, push to a GitHub repo, enable GitHub Pages.
+See [Setup.md](./Setup.md) for the original setup outline. This repository contains the frontend and the outline, but not the three Apps Script files or the sample CSV it references. To run it against your own inventory, you’ll need to supply your own spreadsheet-backed Apps Script endpoint.
 
 ## Possible next steps
 
